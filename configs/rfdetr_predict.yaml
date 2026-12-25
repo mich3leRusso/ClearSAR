@@ -1,0 +1,8 @@
+# Specifies the .pt file for the model to be used during inference.
+model: "/home/simone/myprojects/ClearSAR/runs/rfdetr/checkpoint_best_ema.pth"
+# str: Data source for inference.
+source: /home/simone/myprojects/ClearSAR/ClearSAR/yolo_dataset/images/test
+# Specifies the hardware (e.g., cpu or cuda) to run training on. GPU significantly speeds up training.
+device: cuda
+# threshold
+threshold: 0.5
