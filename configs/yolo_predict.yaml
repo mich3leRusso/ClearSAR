@@ -7,11 +7,11 @@ task: detect
 
 # str: Path to the model checkpoint file.
 # Specifies the .pt file for the model to be used during inference.
-model: /home/simone/myprojects/ClearSAR/runs/detect/experiments/yolo26m_run/weights/best.pt
+model: /home/simone/myprojects/ClearSAR/runs/detect/experiments/yolo26m_run_preprocessed/weights/best.pt
 
 # str: Data source for inference.
 # Can be an image path, video file, directory of images, directory of videos or youtube URL.
-source: /home/simone/myprojects/ClearSAR/ClearSAR/yolo_dataset/images/test
+source: /home/simone/myprojects/ClearSAR/ClearSAR/yolo_dataset_preprocessed/images/test
 
 # float: Confidence threshold for detection filtering.
 # Detections with a confidence score below this value will be discarded.

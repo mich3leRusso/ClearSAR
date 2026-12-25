@@ -6,7 +6,7 @@ model: yolo26m.pt
 # Path to the dataset configuration file (e.g., coco8.yaml). Contains dataset-specific parameters.
 # Type: str
 # Allowed values: Any valid file path
-data: /home/simone/myprojects/ClearSAR/ClearSAR/yolo_dataset/data.yaml
+data: /home/simone/myprojects/ClearSAR/ClearSAR/yolo_dataset_preprocessed/data.yaml
 
 # Total number of training epochs. Each epoch represents a full pass over the entire dataset.
 # Type: int
@@ -24,7 +24,7 @@ time: null
 # Type: int
 # Default: 100
 # Allowed values: >= 1
-patience: 30
+patience: 12
 
 # Batch size. Can be set as an integer, auto mode for GPU utilization, or auto with specified fraction.
 # Type: int/float
@@ -73,7 +73,7 @@ project: experiments
 # Name of the training run. Used for creating a subdirectory within the project folder.
 # Type: str
 # Allowed values: Any valid string
-name: yolo26m_run
+name: yolo26m_run_preprocessed
 
 # If true, allows overwriting of an existing project/name directory.
 # Type: bool
@@ -89,7 +89,7 @@ pretrained: true
 # Type: str
 # Default: 'auto'
 # Allowed values: 'SGD', 'Adam', 'AdamW', 'NAdam', 'RAdam', 'RMSProp', or 'auto'
-optimizer: auto
+optimizer: AdamW
 
 # Sets the random seed for training, ensuring reproducibility.
 # Type: int
@@ -158,7 +158,7 @@ freeze: null
 # Type: float
 # Default: 0.01
 # Allowed values: >0
-lr0: 0.001
+lr0: 0.0005
 
 # Final learning rate as a fraction of the initial rate.
 # Type: float
@@ -182,7 +182,7 @@ weight_decay: 0.0005
 # Type: int
 # Default: 3
 # Allowed values: >= 0
-warmup_epochs: 20
+warmup_epochs: 10
 
 # Initial momentum for the warmup phase.
 # Type: float
@@ -194,7 +194,7 @@ warmup_momentum: 0.8
 # Type: float
 # Default: 0.1
 # Allowed values: > 0
-warmup_bias_lr: 0.1
+warmup_bias_lr: 0.01
 
 # Weight of the box loss component in the loss function.
 # Type: float
@@ -269,13 +269,13 @@ hsv_h: 0.0
 # Type: float
 # Default: 0.7
 # Range: [0.0 - 1.0]
-hsv_s: 0.5
+hsv_s: 0.4
 
 # Modifies the value (brightness) of the image.
 # Type: float
 # Default: 0.4
 # Range: [0.0 - 1.0]
-hsv_v: 0.5
+hsv_v: 0.4
 
 # Rotates the image randomly within the specified degree range.
 # Type: float
@@ -293,7 +293,7 @@ translate: 0.2
 # Type: float
 # Default: 0.5
 # Range: >= 0.0
-scale: 0.5
+scale: 0.2
 
 # Shears the image by a specified degree.
 # Type: float

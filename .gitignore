@@ -3,7 +3,9 @@ data/
 runs/
 *.pt
 *.pth
-
+*.png
+*.pkl
+*.bak
 # ====================================
 
 # Byte-compiled / optimized / DLL files
