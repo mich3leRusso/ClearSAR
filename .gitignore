@@ -1,5 +1,11 @@
 
 data/
+outputs/
+runs/
+preprocessing/
+cubeB/
+ClearSAR/
+*.pt
 *.pth
 
 # ====================================
